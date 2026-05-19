@@ -1,0 +1,39 @@
+[submodule "DiligentEngine"]
+	path = DiligentEngine
+	url = https://github.com/DiligentGraphics/DiligentEngine
+[submodule "HSEDiplomaTemplate"]
+	path = HSEDiplomaTemplate
+	url = https://github.com/stokescat/HSEDiploma
+[submodule "WickedEngine"]
+	path = WickedEngine
+	url = https://github.com/turanszkij/WickedEngine
+[submodule "bevy"]
+	path = bevy
+	url = https://github.com/bevyengine/bevy
+[submodule "bgfx"]
+	path = bgfx
+	url = https://github.com/bkaradzic/bgfx
+[submodule "falcor"]
+	path = falcor
+	url = https://github.com/NVIDIAGameWorks/Falcor
+[submodule "filament"]
+	path = filament
+	url = https://github.com/google/filament
+[submodule "glslViewer"]
+	path = glslViewer
+	url = https://github.com/patriciogonzalezvivo/glslViewer
+[submodule "godot"]
+	path = godot
+	url = https://github.com/godotengine/godot
+[submodule "imgui"]
+	path = imgui
+	url = https://github.com/ocornut/imgui
+[submodule "o3de"]
+	path = o3de
+	url = https://github.com/o3de/o3de
+[submodule "stride"]
+	path = stride
+	url = https://github.com/stride3d/stride
+[submodule "the-forge"]
+	path = the-forge
+	url = https://github.com/ConfettiFX/The-Forge
