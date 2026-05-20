@@ -1,9 +1,6 @@
 [submodule "DiligentEngine"]
 	path = DiligentEngine
 	url = https://github.com/DiligentGraphics/DiligentEngine
-[submodule "HSEDiplomaTemplate"]
-	path = HSEDiplomaTemplate
-	url = https://github.com/stokescat/HSEDiploma
 [submodule "WickedEngine"]
 	path = WickedEngine
 	url = https://github.com/turanszkij/WickedEngine
